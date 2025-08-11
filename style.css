@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #87CEEB; /* Azul cielo */
+    font-family: 'Super Mario Bros.', sans-serif; /* Fuente de Mario - asegúrate de incluirla o usar una similar */
+    margin: 0;
+}
+
+
+@font-face {
+    font-family: 'Super Mario Bros.';
+    src: url('SuperMarioBros-Font.ttf') format('truetype'); /* Reemplaza con la ruta a la fuente si la tienes */
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.calculator {
+    width: 320px;
+    background-color: #DE3163; /* Rosa fuerte */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 4px 4px 10px #00000080;
+    border: 5px solid #FFD700; /* Borde dorado */
+}
+
+
+.display {
+    margin-bottom: 20px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+#result {
+    width: 100%;
+    height: 40px;
+    background-color: transparent;
+    color: #000;
+    border: none;
+    text-align: right;
+    padding: 5px;
+    font-size: 2em;
+    box-sizing: border-box;
+    font-family: 'Super Mario Bros.', sans-serif;
+    outline: none;
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+
+.btn {
+    padding: 15px;
+    font-size: 1.2em;
+    border: 2px solid #FFD700;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #F08080; /* Rojo coral */
+    color: #FFFFFF;
+    transition: background-color 0.3s, border-color 0.3s;
+    font-family: 'Super Mario Bros.', sans-serif;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+.btn:hover {
+    background-color: #DC143C; /* Rojo carmesí */
+    border-color: #FFA500; /* Naranja */
+}
+
+
+.btn.operator {
+    background-color: #FFA500; /* Naranja */
+    border-color: #FFD700; /* Dorado */
+    color: #000;
+}
+
+
+.btn.operator:hover {
+    background-color: #FFD700; /* Dorado */
+    border-color: #FFA500; /* Naranja */
+    color: #000;
+}
